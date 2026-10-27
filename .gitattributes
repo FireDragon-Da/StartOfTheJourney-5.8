@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Auto detect text files and check them out with LF on every OS, so the files
+# on disk match what Diversion stores (Diversion does not convert line endings)
+* text=auto eol=lf
