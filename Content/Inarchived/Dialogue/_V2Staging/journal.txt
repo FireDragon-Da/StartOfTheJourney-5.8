@@ -1,0 +1,44 @@
+(fn RefreshJournal ()
+  (bind _evidencejournal (Variables|Default|GetEvidenceJournal))
+  (Utilities|IsValid _evidencejournal
+    (:"Is Valid"
+      (bind _outactors (Actor|GetAllActorsOfClass "/Game/Inarchived/Blueprints/BP_PrototypeProgressManager.BP_PrototypeProgressManager_C"))
+      (bind pm (Utilities|Casting|CastToBP_PrototypeProgressManager (Utilities|Array|Get(acopy) _outactors)))
+      (bind ids (Class|BPPrototypeProgressManager|GetCollectedEvidenceIDs pm))
+      (bind hasPhoto (Utilities|Array|ContainsItem ids "PhotoAfterDeath"))
+      (bind hasRadio (Utilities|Array|ContainsItem ids "WitnessRecording"))
+      (bind both (and hasPhoto hasRadio))
+      (bind notice (Class|BPPrototypeProgressManager|GetReadDeathNotice pm))
+      (bind guyMet (Utilities|Array|ContainsItem ids "Flag_GuyMet"))
+      (bind endingSeen (Utilities|Array|ContainsItem ids "Flag_EndingConversationSeen"))
+      (bind coreCount (+ (select hasPhoto 1 0) (select hasRadio 1 0)))
+      (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalTitle _evidencejournal) (Utilities|Text|ToText(String) (Utilities|String|BuildString(Integer) "" "EVIDENCE / " coreCount " recorded")))
+      (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalBody _evidencejournal) (Utilities|Text|ToText(String) (Variables|Default|GetJournalText)))
+      (if (== (Variables|Default|GetEndingChoice) 1)
+        (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "END / LEAVE")
+        (else
+          (if (== (Variables|Default|GetEndingChoice) 2)
+            (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "END / STAY")
+            (else
+              (if (Class|BPPrototypeProgressManager|GetPrototypeComplete pm)
+                (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "END")
+                (else
+                  (if (not notice)
+                    (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Find your way to the station. Read the notice.")
+                    (else
+                      (if (not guyMet)
+                        (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Talk to the Guy.")
+                        (else
+                          (if (and both (not endingSeen))
+                            (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Talk to the Guy.")
+                            (else
+                              (if endingSeen
+                                (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Go to the station. Talk to the Guy / Examine the departure ticket.")
+                                (else
+                                  (if (and hasPhoto (not hasRadio))
+                                    (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Investigate the radio.")
+                                    (else
+                                      (if (and hasRadio (not hasPhoto))
+                                        (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Investigate the photograph.")
+                                        (else
+                                          (Widget|SetText(Text) (Class|WBPEvidenceJournal|GetJournalGoal _evidencejournal) "Investigate the photograph and the radio."))))))))))))))))))))))

@@ -1,0 +1,10 @@
+{
+  "StoppedWatch": "[Memory] I remember dropping this watch. It is stopped at 20:42.",
+  "WornKey": "[Memory] I remember a stubborn door handle. I have a spare key, but don't know which door it opens.",
+  "UnsentLetter": "[Memory] A letter in handwriting that looks like mine mentions meeting someone at 20:50.",
+  "EmptySeat": "[Memory] A reservation card specifies the usual table and extra sugar.",
+  "ChangedStreet": "[Trace] New street name covers the old name, Departure Street.",
+  "CarbonRegister": "[Record] Two copies of a record with the same name, stamp and signature give incompatible statuses.",
+  "FreshFootprints": "[Trace] Footprints appear to match my boots.",
+  "DepartureTicket": "[Record] Ticket for tomorrow. Destination blank. Come back when ready."
+}
