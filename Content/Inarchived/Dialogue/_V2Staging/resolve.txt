@@ -1,0 +1,23 @@
+(fn ResolveFinished ()
+  (bind _asbp_town_record (Utilities|Casting|CastToBP_TownRecord (Variables|Default|GetActiveSpeaker))
+    (:then
+      (bind _outactors (Actor|GetAllActorsOfClass "/Game/Inarchived/Blueprints/BP_PrototypeProgressManager.BP_PrototypeProgressManager_C"))
+      (bind _asbp_prototype_progress_manager (Utilities|Casting|CastToBP_PrototypeProgressManager (Utilities|Array|Get(acopy) _outactors)))
+      (if (Class|BPTownRecord|GetCountsasEvidence _asbp_town_record)
+        (Class|BPPrototypeProgressManager|RegisterEvidence _asbp_prototype_progress_manager (Class|BPTownRecord|GetEvidenceID _asbp_town_record))
+        (if (Class|BPPrototypeProgressManager|GetLastAdded _asbp_prototype_progress_manager)
+          (Variables|Default|SetJournalText (Utilities|String|Append (Variables|Default|GetJournalText) (Utilities|String|Append "\n+ " (Utilities|String|Append (Class|BPTownRecord|GetJournalLabel _asbp_town_record) (Utilities|String|Append " / " (Utilities|String|ToString(Text) (Class|WBPDialogueLinear|GetSelectedInterpretation (Variables|Default|GetActiveDialogue)))))))))
+        (Class|BPTownRecord|MarkRecorded _asbp_town_record)
+        (CallFunction|RefreshJournal)
+        (Class|WBPDialogueLinear|ShowNotice (Variables|Default|GetActiveDialogue) "Recorded in your journal" (Class|WBPDialogueLinear|GetSelectedResponse (Variables|Default|GetActiveDialogue)))
+        (Variables|Default|SetCloseNext true)
+        (Class|WBPDialogueLinear|SetComplete false (Variables|Default|GetActiveDialogue))
+        (else
+          (if (Class|WBPDialogueLinear|GetFinalChoice (Variables|Default|GetActiveDialogue))
+            (CallFunction|HandleQuestionerResponse)
+            (else
+              (Class|BPPrototypeProgressManager|MarkDeathNoticeRead _asbp_prototype_progress_manager)
+              (CallFunction|RefreshJournal)
+              (CallFunction|CloseDialogue))))))
+    (:CastFailed
+      (CallFunction|HandleQuestionerResponse))))

@@ -1,0 +1,741 @@
+{
+  "DT_DeathNotice": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "I know this street. I think."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Wasn't I supposed to meet someone at the station today?"
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Right. I'd better get going."
+    },
+    {
+      "row": "04",
+      "speakerText": "Notice",
+      "linearText": "MUNICIPAL RECORDS OFFICE. NOTICE OF DEATH."
+    },
+    {
+      "row": "05",
+      "speakerText": "Notice",
+      "linearText": "Name: yours. Time of death: 20:42. Witness signature: unavailable. Status: FINALIZED."
+    },
+    {
+      "row": "06",
+      "speakerText": "Player",
+      "linearText": "Wait. That's my name."
+    },
+    {
+      "row": "07",
+      "speakerText": "Player",
+      "linearText": "Apparently, I'm dead. That's a bit inconvenient. I had plans."
+    },
+    {
+      "row": "08",
+      "speakerText": "Notice",
+      "linearText": "Objections must be submitted in person by the individual concerned."
+    },
+    {
+      "row": "09",
+      "speakerText": "Notice",
+      "linearText": "APPLICATION REJECTED. Reason: Applicant deceased."
+    },
+    {
+      "row": "10",
+      "speakerText": "Player",
+      "linearText": "I need to be alive to appeal against being dead."
+    },
+    {
+      "row": "11",
+      "speakerText": "Player",
+      "linearText": "Understandable. Terrible system, though."
+    },
+    {
+      "row": "12",
+      "speakerText": "Player",
+      "linearText": "Maybe that guy over there knows something."
+    }
+  ],
+  "DT_Photograph": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Oh, that's me."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "I remember someone telling me to smile properly."
+    },
+    {
+      "row": "03",
+      "speakerText": "Photograph",
+      "linearText": "Taken at 20:46."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "Four minutes after my death. Productive afternoon."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "...Hang on. The station clock says 20:42."
+    }
+  ],
+  "DT_Radio": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Hello? Can anyone hear me?"
+    },
+    {
+      "row": "02",
+      "speakerText": "Recording",
+      "linearText": "Please do not speak during the recording."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Oh, sorry."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "...Wait a minute."
+    },
+    {
+      "row": "05",
+      "speakerText": "Recording",
+      "linearText": "At 20:43, someone left the square. Pretty sure it was him. Same coat. Heading for the station."
+    },
+    {
+      "row": "06",
+      "speakerText": "Recording",
+      "linearText": "Did I see his face? Well, no. But who else would it have been?"
+    },
+    {
+      "row": "07",
+      "speakerText": "Player",
+      "linearText": "I remember walking through the square. At least, I think I do."
+    }
+  ],
+  "DT_StoppedWatch": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Oh, my watch."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "I remember that scratch. Dropped it trying to catch a train."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "That was embarrassing."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "If you can speak, which you probably shouldn't, speak to me. Which you probably also shouldn't."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "...Fine. I get it."
+    },
+    {
+      "row": "06",
+      "speakerText": "Watch",
+      "linearText": "Engraving: Don't be late again."
+    },
+    {
+      "row": "07",
+      "speakerText": "Player",
+      "linearText": "Not quite what I had in mind. Fair enough, though."
+    },
+    {
+      "row": "08",
+      "speakerText": "Player",
+      "linearText": "It's stopped at 20:42."
+    }
+  ],
+  "DT_WornKey": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "My key!"
+    },
+    {
+      "row": "02",
+      "speakerText": "Key tag",
+      "linearText": "Spare. In case you lock yourself out again."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Wow. Apparently someone had a lot of faith in me."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "You had to lift the handle before turning this."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "Which house was it again?"
+    }
+  ],
+  "DT_UnsentLetter": [
+    {
+      "row": "01",
+      "speakerText": "Letter",
+      "linearText": "Meet me at the station at 20:50. I promise I won't be late this time."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "That's definitely my handwriting."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Apparently, punctuality wasn't my strong suit."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "...I wish I remembered who I was meeting."
+    }
+  ],
+  "DT_EmptySeat": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Is this seat taken?"
+    },
+    {
+      "row": "02",
+      "speakerText": "Reservation card",
+      "linearText": "Reserved. Same table as usual. Extra sugar."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "By me, apparently."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "...Okay. That's oddly specific."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "Sorry to keep myself waiting."
+    }
+  ],
+  "DT_ChangedStreet": [
+    {
+      "row": "01",
+      "speakerText": "Street sign",
+      "linearText": "RETURN STREET."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Wasn't this Departure Street?"
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Oh. You can still see the old letters."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "Well, that's convenient. Depending on where I'm going."
+    }
+  ],
+  "DT_CarbonRegister": [
+    {
+      "row": "01",
+      "speakerText": "Register",
+      "linearText": "Name: yours. DECEASED. 20:42. FINALIZED."
+    },
+    {
+      "row": "02",
+      "speakerText": "Carbon copy",
+      "linearText": "Same name. ARRIVAL PENDING. 20:42. FINALIZED."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Same stamp. Same signature."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "Am I dead or haven't I arrived yet?"
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "Someone really needs to sort out their paperwork."
+    }
+  ],
+  "DT_FreshFootprints": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Those look like my footprints."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Even the damaged heel is the same."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Either I've been here before, or someone has excellent taste in shoes."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "Neither is particularly helpful."
+    }
+  ],
+  "DT_DepartureTicket": [
+    {
+      "row": "01",
+      "speakerText": "Ticket",
+      "linearText": "TOWN RAILWAY. Passenger: yours. Date: Tomorrow. Destination: blank."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Tomorrow? I'll come back to this."
+    }
+  ],
+  "DT_DepartureTicketReady": [
+    {
+      "row": "01",
+      "speakerText": "Ticket",
+      "linearText": "TOWN RAILWAY. Passenger: yours. Date: Tomorrow. Destination: blank."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Tomorrow?"
+    },
+    {
+      "row": "03",
+      "speakerText": "The Guy",
+      "linearText": "That's what it says."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "There's no destination."
+    },
+    {
+      "row": "05",
+      "speakerText": "The Guy",
+      "linearText": "I noticed."
+    },
+    {
+      "row": "06",
+      "speakerText": "Player",
+      "linearText": "What would you do?"
+    },
+    {
+      "row": "07",
+      "speakerText": "The Guy",
+      "linearText": "I don't have anywhere in particular I need to be."
+    },
+    {
+      "row": "08",
+      "speakerText": "Player",
+      "linearText": "That's remarkably unhelpful."
+    },
+    {
+      "row": "09",
+      "speakerText": "The Guy",
+      "linearText": "I've been told. What about you?"
+    }
+  ],
+  "DT_GuyPreNotice": [
+    {
+      "row": "01",
+      "speakerText": "The Guy",
+      "linearText": "Hey. You're out early. Or late. Hard to tell around here."
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "There's a notice down the street. Might be worth a look."
+    }
+  ],
+  "DT_GuyG0": [
+    {
+      "row": "01",
+      "speakerText": "The Guy",
+      "linearText": "Hey. Took you long enough."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Do I know you?"
+    },
+    {
+      "row": "03",
+      "speakerText": "The Guy",
+      "linearText": "Good question."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "Apparently, I'm dead."
+    },
+    {
+      "row": "05",
+      "speakerText": "The Guy",
+      "linearText": "That's unfortunate."
+    },
+    {
+      "row": "06",
+      "speakerText": "Player",
+      "linearText": "I had plans, too."
+    },
+    {
+      "row": "07",
+      "speakerText": "The Guy",
+      "linearText": "At the station?"
+    },
+    {
+      "row": "08",
+      "speakerText": "Player",
+      "linearText": "...Did I tell you that?"
+    },
+    {
+      "row": "09",
+      "speakerText": "The Guy",
+      "linearText": "Lucky guess."
+    },
+    {
+      "row": "10",
+      "speakerText": "Player",
+      "linearText": "You don't seem particularly concerned."
+    },
+    {
+      "row": "11",
+      "speakerText": "The Guy",
+      "linearText": "Well, you walked here."
+    },
+    {
+      "row": "12",
+      "speakerText": "Player",
+      "linearText": "So the notice is wrong?"
+    },
+    {
+      "row": "13",
+      "speakerText": "The Guy",
+      "linearText": "I said you walked here."
+    },
+    {
+      "row": "14",
+      "speakerText": "Player",
+      "linearText": "...Right. Any ideas?"
+    },
+    {
+      "row": "15",
+      "speakerText": "The Guy",
+      "linearText": "There's a photograph near the western rooftops and a radio above the northern arcade. Could be worth a look."
+    },
+    {
+      "row": "16",
+      "speakerText": "Player",
+      "linearText": "You couldn't have just started with that?"
+    },
+    {
+      "row": "17",
+      "speakerText": "The Guy",
+      "linearText": "Where's the fun in that?"
+    }
+  ],
+  "DT_GuyRedirect": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Any luck on your end?"
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "I haven't moved."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Right. Very helpful."
+    },
+    {
+      "row": "04",
+      "speakerText": "The Guy",
+      "linearText": "The photograph and the radio. Let's start there."
+    }
+  ],
+  "DT_GuyG2P": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "I found a picture of myself. The times don't match."
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "Two times and one photograph."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "Which one do you believe?"
+    },
+    {
+      "row": "04",
+      "speakerText": "The Guy",
+      "linearText": "I haven't got enough to tell. Have you checked the radio?"
+    }
+  ],
+  "DT_GuyG2R": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Someone saw me after 20:42."
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "Did they recognize you?"
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "My coat, apparently."
+    },
+    {
+      "row": "04",
+      "speakerText": "The Guy",
+      "linearText": "Nice coat."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "That's not the point."
+    },
+    {
+      "row": "06",
+      "speakerText": "The Guy",
+      "linearText": "I know. What about the photograph?"
+    }
+  ],
+  "DT_GuyEnding": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "I found them."
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "And?"
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "The photograph suggests I was alive. The recording says someone saw me."
+    },
+    {
+      "row": "04",
+      "speakerText": "The Guy",
+      "linearText": "That's what they say."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "But I can't even be sure of that."
+    },
+    {
+      "row": "06",
+      "speakerText": "The Guy",
+      "linearText": "No."
+    },
+    {
+      "row": "07",
+      "speakerText": "Player",
+      "linearText": "I remember this place. What if none of it actually happened?"
+    },
+    {
+      "row": "08",
+      "speakerText": "The Guy",
+      "linearText": "I don't know."
+    },
+    {
+      "row": "09",
+      "speakerText": "Player",
+      "linearText": "Then what am I supposed to believe?"
+    },
+    {
+      "row": "10",
+      "speakerText": "The Guy",
+      "linearText": "What do you remember about today?"
+    },
+    {
+      "row": "11",
+      "speakerText": "Player",
+      "linearText": "Today?"
+    },
+    {
+      "row": "12",
+      "speakerText": "The Guy",
+      "linearText": "Since you got here."
+    },
+    {
+      "row": "13",
+      "speakerText": "Player",
+      "linearText": "Walking around. Climbing buildings. Finding things. Talking to you."
+    },
+    {
+      "row": "14",
+      "speakerText": "The Guy",
+      "linearText": "Quite a lot, actually."
+    },
+    {
+      "row": "15",
+      "speakerText": "Player",
+      "linearText": "...You know, you're really annoying sometimes."
+    },
+    {
+      "row": "16",
+      "speakerText": "The Guy",
+      "linearText": "Apparently."
+    },
+    {
+      "row": "17",
+      "speakerText": "Player",
+      "linearText": "So what happens now?"
+    },
+    {
+      "row": "18",
+      "speakerText": "The Guy",
+      "linearText": "There's a ticket at the station. You could have a look."
+    },
+    {
+      "row": "19",
+      "speakerText": "Player",
+      "linearText": "Right. I was going there anyway."
+    },
+    {
+      "row": "20",
+      "speakerText": "The Guy",
+      "linearText": "I'll see you there."
+    }
+  ],
+  "DT_GuyG4": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "Well. I made it."
+    },
+    {
+      "row": "02",
+      "speakerText": "The Guy",
+      "linearText": "You did."
+    },
+    {
+      "row": "03",
+      "speakerText": "Player",
+      "linearText": "I can't remember who I was supposed to meet."
+    },
+    {
+      "row": "04",
+      "speakerText": "The Guy",
+      "linearText": "Do you want to wait?"
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "...Maybe not today."
+    }
+  ],
+  "DT_GuyAfterChoice": [
+    {
+      "row": "01",
+      "speakerText": "Player",
+      "linearText": "See you tomorrow, then."
+    }
+  ],
+  "DT_GuyAfterLeave": [
+    {
+      "row": "01",
+      "speakerText": "The Guy",
+      "linearText": "Alright, then."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "Aren't you coming?"
+    },
+    {
+      "row": "03",
+      "speakerText": "The Guy",
+      "linearText": "Where else would I go?"
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "...Right."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "See you tomorrow, then."
+    }
+  ],
+  "DT_GuyAfterStay": [
+    {
+      "row": "01",
+      "speakerText": "The Guy",
+      "linearText": "Alright, then."
+    },
+    {
+      "row": "02",
+      "speakerText": "Player",
+      "linearText": "I think I'll take another walk."
+    },
+    {
+      "row": "03",
+      "speakerText": "The Guy",
+      "linearText": "Mind the stairs."
+    },
+    {
+      "row": "04",
+      "speakerText": "Player",
+      "linearText": "I make no promises."
+    },
+    {
+      "row": "05",
+      "speakerText": "Player",
+      "linearText": "See you tomorrow, then."
+    }
+  ]
+}

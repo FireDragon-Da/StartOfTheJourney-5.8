@@ -1,0 +1,45 @@
+(fn Talk ()
+  (bind _asbp_third_person_character (Utilities|Casting|CastToBP_ThirdPersonCharacter (Game|GetPlayerPawn 0)))
+  (Utilities|IsValid (Class|BPThirdPersonCharacter|GetActiveDialogue _asbp_third_person_character)
+    (:"Is Not Valid"
+      (bind _outactors (Actor|GetAllActorsOfClass "/Game/Inarchived/Blueprints/BP_PrototypeProgressManager.BP_PrototypeProgressManager_C"))
+      (bind pm (Utilities|Casting|CastToBP_PrototypeProgressManager (Utilities|Array|Get(acopy) _outactors)))
+      (bind ids (Class|BPPrototypeProgressManager|GetCollectedEvidenceIDs pm))
+      (bind hasPhoto (Utilities|Array|ContainsItem ids "PhotoAfterDeath"))
+      (bind hasRadio (Utilities|Array|ContainsItem ids "WitnessRecording"))
+      (bind both (and hasPhoto hasRadio))
+      (bind notice (Class|BPPrototypeProgressManager|GetReadDeathNotice pm))
+      (bind guyMet (Utilities|Array|ContainsItem ids "Flag_GuyMet"))
+      (bind endingSeen (Utilities|Array|ContainsItem ids "Flag_EndingConversationSeen"))
+      (bind complete (Class|BPPrototypeProgressManager|GetPrototypeComplete pm))
+      (bind dlg (UserInterface|CreateWidget "/Game/Week8/WBP_DialogueLinear.WBP_DialogueLinear_C" (Game|GetPlayerController 0)))
+      (Class|WBPDialogueLinear|SetOfferChoice false dlg)
+      (Class|WBPDialogueLinear|SetFinalChoice false dlg)
+      (Class|WBPDialogueLinear|SetInterpretationMode true dlg)
+      (if complete
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyAfterChoice.DT_GuyAfterChoice" dlg)
+                        (else
+                          (if endingSeen
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyG4.DT_GuyG4" dlg)
+                        (else
+                          (if (not notice)
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyPreNotice.DT_GuyPreNotice" dlg)
+                        (else
+                          (if (not guyMet)
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyG0.DT_GuyG0" dlg)
+                        (else
+                          (if both
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyEnding.DT_GuyEnding" dlg)
+                        (else
+                          (if hasPhoto
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyG2P.DT_GuyG2P" dlg)
+                        (else
+                          (if hasRadio
+                        (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyG2R.DT_GuyG2R" dlg)
+                        (else
+                          (Class|WBPDialogueLinear|SetDialogueTable "/Game/Inarchived/Dialogue/DT_GuyRedirect.DT_GuyRedirect" dlg)))))))))))))))
+      (Class|BPThirdPersonCharacter|SetActiveDialogue dlg _asbp_third_person_character)
+      (Class|BPThirdPersonCharacter|SetActiveSpeaker self _asbp_third_person_character)
+      (Class|BPThirdPersonCharacter|SetCloseNext false _asbp_third_person_character)
+      (UserInterface|Viewport|AddToViewport dlg 10)
+      (Class|WBPDialogueLinear|BeginDialogue dlg))))

@@ -1,0 +1,29 @@
+{
+  "PhotoAfterDeath": {
+    "prompt": "What do you make of the photograph?",
+    "a": "The death notice might be wrong.",
+    "b": "The photograph's timing might be wrong.",
+    "resA": "At least it's something.",
+    "resB": "That still leaves me with the notice.",
+    "journal_record": "[Record] Photo labeled 20:46; station clock in the image reads 20:42.",
+    "journal_interp_a": "My interpretation: The death notice might be wrong.",
+    "journal_interp_b": "My interpretation: The photograph's timing might be wrong."
+  },
+  "WitnessRecording": {
+    "prompt": "Do you trust the witness?",
+    "a": "I remember being there, too.",
+    "b": "They could have seen someone else.",
+    "resA": "I guess that makes two of us.",
+    "resB": "That's a lot of responsibility for a coat.",
+    "journal_record": "[Record] Witness reports seeing someone in the protagonist's coat at 20:43; face not seen.",
+    "journal_interp_a": "My interpretation: I remember being there, too.",
+    "journal_interp_b": "My interpretation: They could have seen someone else."
+  },
+  "final": {
+    "prompt": "Choose what to do next.",
+    "leave": "Leave. I think I'm ready to go somewhere else.",
+    "stay": "Stay. I think I'd like to spend a little more time here.",
+    "end_leave": "END / LEAVE",
+    "end_stay": "END / STAY"
+  }
+}
